@@ -1,0 +1,6 @@
+method,neural_fc_r,neural_fc_mae,arousal_r2_retained,vascular_r2_leaked,neural_ts_r
+No_GSR,0.461141,0.364960,0.166381,0.408569,0.573718
+Mean_GSR,0.582899,0.274768,0.048707,0.140208,0.664756
+Lag_Adjusted_GSR,0.868554,0.167627,0.061821,0.050237,0.718668
+Arousal_Preserving_Reg,0.732585,0.312577,0.292169,0.070016,0.651058
+Oracle_Physio_Reg,0.993805,0.052764,0.000000,0.000000,0.873996
